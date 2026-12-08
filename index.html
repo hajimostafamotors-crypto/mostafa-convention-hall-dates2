@@ -1,121 +1,52 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0f4a3c">
-  <title>Mostafa Convention Hall Dates</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+Bengali:wght@400;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root{font-family:Inter,"Noto Sans Bengali",system-ui,sans-serif;color:#14251f;background:#f1f5f3;font-synthesis:none}*{box-sizing:border-box}body{margin:0;font-size:17px;line-height:1.5}.top{background:#0f4a3c;color:#fff;padding:22px max(18px,calc((100vw - 960px)/2))}.top h1{font-size:clamp(24px,5vw,34px);line-height:1.2;margin:0}.top p{margin:6px 0 0}.wrap{max-width:960px;margin:auto;padding:20px 16px 48px}.notice{background:#fff4d6;border:1px solid #bc8e25;border-radius:10px;padding:12px 14px;margin-bottom:16px;font-size:15px}.toolbar{display:flex;align-items:center;gap:12px;margin-bottom:12px}.toolbar h2{flex:1;text-align:center;margin:0;font-size:23px}.button{border:2px solid #0f5a48;color:#0f5a48;background:#fff;border-radius:9px;min-height:48px;padding:8px 14px;font:inherit;font-weight:700;cursor:pointer}.button.primary{background:#0f5a48;color:#fff}.button.danger{border-color:#a8281f;color:#a8281f}.button:focus-visible{outline:3px solid #0b57d0;outline-offset:2px}.dow,.calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}.dow{margin-bottom:5px}.dow span{text-align:center;color:#4a5f58;font-size:14px;font-weight:700;padding:5px 0}.date{min-width:0;min-height:65px;border:1px solid #cdd9d4;background:#fff;border-radius:8px;padding:6px 3px;display:flex;flex-direction:column;align-items:center;gap:5px;cursor:pointer}.date.selected{outline:3px solid #0f5a48;outline-offset:1px}.date.today .number{border-radius:50%;background:#0f5a48;color:#fff}.date.empty{border:0;background:transparent;cursor:default}.number{font-weight:700;min-width:30px;text-align:center}.marks{display:flex;flex-direction:column;gap:3px;width:90%}.mark{height:6px;border-radius:3px;background:#e1f2e8}.mark.on{background:#a8281f}.panel,.legend{background:#fff;border:1px solid #cdd9d4;border-radius:12px;padding:16px;margin-top:18px}.panel h2,.legend h2{margin:0 0 12px;font-size:22px}.booking-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0;border-top:1px solid #e1e8e4}.booking-row strong{display:block}.booking-row small{color:#4a5f58}.status{border-radius:30px;padding:4px 11px;font-weight:700;background:#e1f2e8;color:#1b6e3f;white-space:nowrap}.status.taken{background:#fbe2de;color:#a8281f}.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}.actions .button{flex:1 1 155px}.legend p{margin:6px 0}.error{color:#a8281f;font-weight:700}.loading{color:#4a5f58}.foot{font-size:14px;color:#4a5f58;margin-top:18px}.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(max-width:420px){.wrap{padding-inline:10px}.date{min-height:58px}.dow,.calendar{gap:3px}.toolbar{gap:5px}.toolbar h2{font-size:20px}.toolbar .button{padding-inline:9px}}
-  </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0f4a3c">
+<title>Mostafa Convention Hall Dates</title>
+<style>
+:root{font:17px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:#14251f;background:#f1f5f3}*{box-sizing:border-box}body{margin:0}.top{background:#0f4a3c;color:white;padding:22px max(18px,calc((100vw - 960px)/2))}.top h1{font-size:clamp(24px,5vw,34px);line-height:1.2;margin:0}.top p{margin:6px 0 0}.wrap{max-width:960px;margin:auto;padding:20px 16px 48px}.notice,.panel,.legend{border-radius:12px;padding:14px 16px;margin-bottom:16px}.notice{background:#fff4d6;border:1px solid #bc8e25}.toolbar{display:flex;align-items:center;gap:10px;margin-bottom:12px}.toolbar h2{flex:1;text-align:center;margin:0;font-size:23px}.button{border:2px solid #0f5a48;color:#0f5a48;background:#fff;border-radius:9px;min-height:48px;padding:8px 14px;font:inherit;font-weight:700;cursor:pointer}.primary{background:#0f5a48;color:white}.danger{border-color:#a8281f;color:#a8281f}.button:disabled{opacity:.45;cursor:not-allowed}.button:focus-visible,.date:focus-visible{outline:3px solid #0b57d0;outline-offset:2px}.dow,.calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}.dow{margin-bottom:5px}.dow span{text-align:center;color:#4a5f58;font-size:14px;font-weight:700}.date{min-width:0;min-height:62px;border:1px solid #cdd9d4;background:white;border-radius:8px;padding:5px 3px;display:flex;flex-direction:column;align-items:center;gap:5px;cursor:pointer}.date.selected{outline:3px solid #0f5a48;outline-offset:1px}.date.today .number{border-radius:50%;background:#0f5a48;color:white}.blank{border:0;background:transparent}.number{font-weight:700;min-width:30px;text-align:center}.marks{display:flex;flex-direction:column;gap:3px;width:90%}.mark{height:6px;border-radius:3px;background:#e1f2e8}.mark.on{background:#a8281f}.panel,.legend{background:white;border:1px solid #cdd9d4;margin:18px 0}.panel h2,.legend h2{margin:0 0 10px;font-size:22px}.booking-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid #e1e8e4}.status{border-radius:30px;padding:4px 11px;font-weight:700;background:#e1f2e8;color:#1b6e3f}.status.taken{background:#fbe2de;color:#a8281f}.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.actions .button{flex:1 1 145px}.message{margin:0 0 12px;color:#4a5f58}.error{color:#a8281f;font-weight:700}.legend p{margin:6px 0}.warning{font-size:14px;color:#4a5f58;margin-top:18px}@media(max-width:420px){.wrap{padding-inline:10px}.toolbar{gap:5px}.toolbar h2{font-size:19px}.toolbar .button{padding-inline:10px}.dow,.calendar{gap:3px}.date{min-height:56px}}
+</style>
 </head>
 <body>
-  <header class="top"><h1 id="hallTitle">Mostafa Convention Hall Dates</h1><p id="subtitle">Check available dates and times</p></header>
-  <main class="wrap">
-    <div class="notice" id="publicNotice">Public calendar: anyone can add or remove a booking. Please do not enter private client information.</div>
-    <p id="message" role="status" aria-live="polite" class="loading">Connecting to the shared calendar…</p>
-    <section aria-label="Booking calendar">
-      <div class="toolbar"><button class="button" id="prev" type="button" aria-label="Previous month">‹</button><h2 id="monthTitle"></h2><button class="button" id="next" type="button" aria-label="Next month">›</button></div>
-      <div class="dow" id="dow" aria-hidden="true"></div><div class="calendar" id="calendar" role="grid" aria-label="Dates"></div>
-    </section>
-    <section class="panel" aria-live="polite"><h2 id="selectedTitle">Choose a date</h2><div id="dayDetails"></div></section>
-    <section class="legend"><h2>Booking information</h2><p>Day and Night can be booked separately. Full day takes both. Logno reserves the night; daytime remains available.</p><p><strong>Important:</strong> This site has no login. Anyone with the link can make changes, and changes are visible to everyone.</p></section>
-  </main>
+<header class="top"><h1>Mostafa Convention Hall Dates</h1><p>Check available dates and times</p></header>
+<main class="wrap">
+<div class="notice">Public calendar: anyone can add or remove a booking. Do not enter private client information.</div>
+<p id="message" class="message" role="status" aria-live="polite">Connecting to the shared calendar…</p>
+<section aria-label="Booking calendar"><div class="toolbar"><button class="button" id="prev" type="button" aria-label="Previous month">‹</button><h2 id="monthTitle"></h2><button class="button" id="next" type="button" aria-label="Next month">›</button></div><div class="dow" id="dow" aria-hidden="true"></div><div class="calendar" id="calendar"></div></section>
+<section class="panel" aria-live="polite"><h2 id="selectedTitle"></h2><div id="dayDetails"></div></section>
+<section class="legend"><h2>Booking information</h2><p>Day and Night can be booked separately. Full day takes both. Logno reserves the night; daytime remains available.</p><p class="warning">No login is required. Anyone with this link can make changes, and changes are visible to everyone.</p></section>
+</main>
 <script>
-(() => {
-  'use strict';
-  // Public Supabase project configuration. A publishable key is designed for browser use;
-  // database permissions are controlled by the RLS policies in supabase/schema.sql.
-  const SUPABASE_URL = 'https://djkqzwzblwcrjybcukcx.supabase.co';
-  const SUPABASE_KEY = 'sb_publishable_HclTByjWk417Jlr43_wmWQ_DJ9Isvku';
-  const API = SUPABASE_URL + '/rest/v1/bookings';
-  const labels = {day:'Day',night:'Night',full:'Full day',logno:'Logno'};
-  const today = new Date(); today.setHours(0,0,0,0);
-  let month = new Date(today.getFullYear(),today.getMonth(),1);
-  let selected = iso(today);
-  let bookings = [];
-  const $ = id => document.getElementById(id);
-  const pad = n => String(n).padStart(2,'0');
-  const iso = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
-  const dateFrom = s => { const [y,m,d]=s.split('-').map(Number); return new Date(y,m-1,d); };
-  const fmtDate = s => new Intl.DateTimeFormat(undefined,{weekday:'long',year:'numeric',month:'long',day:'numeric'}).format(dateFrom(s));
-  const setMessage = (text,error=false) => { $('message').textContent=text; $('message').className=error?'error':'loading'; };
-  const headers = {'apikey':SUPABASE_KEY,'Content-Type':'application/json'};
-  const occ = slot => ({day:slot==='day'||slot==='full',night:slot==='night'||slot==='full'||slot==='logno'});
-  function dayInfo(date){
-    const rows=bookings.filter(b=>b.booking_date===date);
-    const info={rows,day:false,night:false};
-    rows.forEach(b=>{const o=occ(b.slot);info.day ||= o.day;info.night ||= o.night;});
-    return info;
-  }
-  async function load(){
-    try{
-      const response=await fetch(API+'?select=id,booking_date,slot&order=booking_date.asc',{headers,cache:'no-store'});
-      if(!response.ok) throw new Error(await response.text());
-      bookings=await response.json(); setMessage('Shared calendar is up to date.'); render();
-    }catch(error){
-      setMessage('Could not load bookings. Confirm that the Supabase table and public policies are set up (see README).',true);
-      console.error(error);
-    }
-  }
-  function render(){
-    $('monthTitle').textContent=new Intl.DateTimeFormat(undefined,{month:'long',year:'numeric'}).format(month);
-    $('selectedTitle').textContent=fmtDate(selected);
-    const dow=$('dow');dow.replaceChildren();
-    // Calendar week begins Saturday, matching the original hall calendar.
-    const reference=new Date(2026,11,5);
-    for(let i=0;i<7;i++){const span=document.createElement('span');span.textContent=new Intl.DateTimeFormat(undefined,{weekday:'short'}).format(new Date(reference.getFullYear(),reference.getMonth(),reference.getDate()+i));dow.append(span);}
-    const grid=$('calendar');grid.replaceChildren();
-    const offset=(month.getDay()+1)%7;
-    for(let i=0;i<offset;i++){const blank=document.createElement('div');blank.className='date empty';blank.setAttribute('aria-hidden','true');grid.append(blank);}
-    const days=new Date(month.getFullYear(),month.getMonth()+1,0).getDate();
-    for(let n=1;n<=days;n++){
-      const key=`${month.getFullYear()}-${pad(month.getMonth()+1)}-${pad(n)}`,info=dayInfo(key),button=document.createElement('button');
-      button.type='button';button.className='date'+(key===selected?' selected':'')+(key===iso(today)?' today':'');button.setAttribute('role','gridcell');
-      button.setAttribute('aria-label',`${fmtDate(key)}: Day ${info.day?'booked':'available'}, Night ${info.night?'booked':'available'}`);
-      const number=document.createElement('span');number.className='number';number.textContent=new Intl.NumberFormat().format(n);button.append(number);
-      const marks=document.createElement('span');marks.className='marks';marks.setAttribute('aria-hidden','true');
-      for(const slot of ['day','night']){const mark=document.createElement('i');mark.className='mark'+(info[slot]?' on':'');marks.append(mark);}button.append(marks);
-      button.addEventListener('click',()=>{selected=key;render();});grid.append(button);
-    }
-    renderDetails();
-  }
-  function renderDetails(){
-    const target=$('dayDetails');target.replaceChildren();const info=dayInfo(selected);
-    for(const slot of ['day','night']){
-      const item=document.createElement('div');item.className='booking-row';
-      const text=document.createElement('div'),strong=document.createElement('strong');strong.textContent=labels[slot];const small=document.createElement('small');small.textContent=slot==='day'?'Daytime booking':'Night booking';text.append(strong,small);
-      const taken=info[slot],status=document.createElement('span');status.className='status'+(taken?' taken':'');status.textContent=taken?'Booked':'Available';item.append(text,status);target.append(item);
-    }
-    const actions=document.createElement('div');actions.className='actions';
-    for(const slot of ['day','night','full','logno']){
-      const b=document.createElement('button');b.type='button';b.className='button primary';b.textContent='Book '+labels[slot];
-      const o=occ(slot);b.disabled=(o.day&&info.day)||(o.night&&info.night);b.addEventListener('click',()=>addBooking(selected,slot));actions.append(b);
-    }
-    target.append(actions);
-    if(info.rows.length){
-      const list=document.createElement('div');list.style.marginTop='12px';
-      info.rows.forEach(row=>{const line=document.createElement('div');line.className='booking-row';const label=document.createElement('strong');label.textContent=labels[row.slot]||row.slot;const remove=document.createElement('button');remove.type='button';remove.className='button danger';remove.textContent='Remove';remove.setAttribute('aria-label','Remove '+labels[row.slot]+' booking');remove.addEventListener('click',()=>removeBooking(row.id));line.append(label,remove);list.append(line);});target.append(list);
-    }
-  }
-  async function addBooking(date,slot){
-    if(!confirm(`Add a ${labels[slot]} booking for ${fmtDate(date)}?`))return;
-    try{const response=await fetch(API,{method:'POST',headers:{...headers,'Prefer':'return=minimal'},body:JSON.stringify({booking_date:date,slot})});if(!response.ok)throw new Error(await response.text());await load();}
-    catch(error){setMessage('Could not save this booking. Check the Supabase setup and try again.',true);console.error(error);}
-  }
-  async function removeBooking(id){
-    if(!confirm('Remove this booking? Anyone can do this on this public calendar.'))return;
-    try{const response=await fetch(API+'?id=eq.'+encodeURIComponent(id),{method:'DELETE',headers:{...headers,'Prefer':'return=minimal'}});if(!response.ok)throw new Error(await response.text());await load();}
-    catch(error){setMessage('Could not remove the booking. Check the Supabase setup and try again.',true);console.error(error);}
-  }
-  $('prev').addEventListener('click',()=>{month=new Date(month.getFullYear(),month.getMonth()-1,1);render();});
-  $('next').addEventListener('click',()=>{month=new Date(month.getFullYear(),month.getMonth()+1,1);render();});
-  render();load();
-  // Poll for changes so visitors see bookings made by other people.
-  window.setInterval(load,15000);
+(()=>{'use strict';
+const SUPABASE_URL='https://djkqzwzblwcrjybcukcx.supabase.co';
+const SUPABASE_KEY='sb_publishable_HclTByjWk417Jlr43_wmWQ_DJ9Isvku';
+const API=SUPABASE_URL+'/rest/v1/bookings';
+const labels={day:'Day',night:'Night',full:'Full day',logno:'Logno'};
+const $=id=>document.getElementById(id),pad=n=>String(n).padStart(2,'0');
+const iso=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const fromISO=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const today=new Date();today.setHours(0,0,0,0);
+let month=new Date(today.getFullYear(),today.getMonth(),1),selected=iso(today),bookings=[];
+const headers={apikey:SUPABASE_KEY,'Content-Type':'application/json'};
+const dateLabel=s=>new Intl.DateTimeFormat(undefined,{weekday:'long',year:'numeric',month:'long',day:'numeric'}).format(fromISO(s));
+const occupied=s=>({day:s==='day'||s==='full',night:s==='night'||s==='full'||s==='logno'});
+function infoFor(date){const rows=bookings.filter(b=>b.booking_date===date);let day=false,night=false;for(const b of rows){const o=occupied(b.slot);day=day||o.day;night=night||o.night}return{rows,day,night}}
+function message(text,error=false){$('message').textContent=text;$('message').className='message'+(error?' error':'')}
+async function load(){try{const r=await fetch(API+'?select=id,booking_date,slot&order=booking_date.asc',{headers,cache:'no-store'});if(!r.ok)throw Error(`${r.status}: ${await r.text()}`);bookings=await r.json();message('Shared calendar is up to date.');render()}catch(e){message('Could not load shared bookings. Check the Supabase table and public policies, then reload.',true);console.error('Supabase calendar error:',e)}}
+function render(){
+ $('monthTitle').textContent=new Intl.DateTimeFormat(undefined,{month:'long',year:'numeric'}).format(month);$('selectedTitle').textContent=dateLabel(selected);
+ const dow=$('dow');dow.replaceChildren();const sat=new Date(2026,11,5);for(let i=0;i<7;i++){const x=document.createElement('span');x.textContent=new Intl.DateTimeFormat(undefined,{weekday:'short'}).format(new Date(2026,11,5+i));dow.append(x)}
+ const grid=$('calendar');grid.replaceChildren();for(let i=0;i<(month.getDay()+1)%7;i++){const x=document.createElement('span');x.className='date blank';grid.append(x)}
+ const count=new Date(month.getFullYear(),month.getMonth()+1,0).getDate();for(let n=1;n<=count;n++){const key=`${month.getFullYear()}-${pad(month.getMonth()+1)}-${pad(n)}`,info=infoFor(key),b=document.createElement('button');b.type='button';b.className='date'+(key===selected?' selected':'')+(key===iso(today)?' today':'');b.setAttribute('aria-label',`${dateLabel(key)}; Day ${info.day?'booked':'available'}, Night ${info.night?'booked':'available'}`);const num=document.createElement('span');num.className='number';num.textContent=new Intl.NumberFormat().format(n);b.append(num);const marks=document.createElement('span');marks.className='marks';marks.setAttribute('aria-hidden','true');for(const slot of ['day','night']){const mark=document.createElement('i');mark.className='mark'+(info[slot]?' on':'');marks.append(mark)}b.append(marks);b.addEventListener('click',()=>{selected=key;render()});grid.append(b)}
+ renderDetails()
+}
+function renderDetails(){const target=$('dayDetails');target.replaceChildren();const info=infoFor(selected);for(const slot of ['day','night']){const row=document.createElement('div');row.className='booking-row';const title=document.createElement('strong');title.textContent=labels[slot];const status=document.createElement('span');status.className='status'+(info[slot]?' taken':'');status.textContent=info[slot]?'Booked':'Available';row.append(title,status);target.append(row)}
+ const actions=document.createElement('div');actions.className='actions';for(const slot of ['day','night','full','logno']){const b=document.createElement('button');b.type='button';b.className='button primary';b.textContent='Book '+labels[slot];const o=occupied(slot);b.disabled=(o.day&&info.day)||(o.night&&info.night);b.addEventListener('click',()=>add(selected,slot));actions.append(b)}target.append(actions);
+ if(info.rows.length){for(const booking of info.rows){const row=document.createElement('div');row.className='booking-row';const title=document.createElement('strong');title.textContent=labels[booking.slot]||booking.slot;const remove=document.createElement('button');remove.type='button';remove.className='button danger';remove.textContent='Remove';remove.addEventListener('click',()=>removeBooking(booking.id));row.append(title,remove);target.append(row)}}
+}
+async function add(date,slot){if(!confirm(`Add a ${labels[slot]} booking for ${dateLabel(date)}?`))return;try{const r=await fetch(API,{method:'POST',headers:{...headers,Prefer:'return=minimal'},body:JSON.stringify({booking_date:date,slot})});if(!r.ok)throw Error(`${r.status}: ${await r.text()}`);await load()}catch(e){message('Could not save booking. Check Supabase permissions and try again.',true);console.error(e)}}
+async function removeBooking(id){if(!confirm('Remove this booking? Anyone can remove bookings on this public calendar.'))return;try{const r=await fetch(API+'?id=eq.'+encodeURIComponent(id),{method:'DELETE',headers:{...headers,Prefer:'return=minimal'}});if(!r.ok)throw Error(`${r.status}: ${await r.text()}`);await load()}catch(e){message('Could not remove booking. Check Supabase permissions and try again.',true);console.error(e)}}
+$('prev').addEventListener('click',()=>{month=new Date(month.getFullYear(),month.getMonth()-1,1);render()});$('next').addEventListener('click',()=>{month=new Date(month.getFullYear(),month.getMonth()+1,1);render()});render();load();setInterval(load,15000)
 })();
 </script>
 </body>
