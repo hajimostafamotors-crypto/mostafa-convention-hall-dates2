@@ -1,19 +1,15 @@
 # Mostafa Convention Hall Dates
 
-A no-login public calendar. Everyone can view, add, and remove Day, Night, Full day, and Logno bookings. The site refreshes from Supabase every 15 seconds.
+A public no-login calendar for Day, Night and Full day bookings. Visitors can mark Logno dates independently; Logno is a religious-date marker, not an event booking and does not itself block Day or Night availability. The calendar refreshes every 15 seconds.
 
-## Configure the shared database (one-time)
+## Apply the updated database setup
 
-1. Open the Supabase project dashboard for `djkqzwzblwcrjybcukcx`.
-2. Go to **SQL Editor** and run the contents of [`supabase/schema.sql`](supabase/schema.sql).
-3. The site is already configured with the project URL and the publishable key supplied by the owner. Publishable keys are intended for public/browser use; never put a Supabase `service_role` or secret key in this repository.
+1. Open the project's [Supabase SQL Editor](https://supabase.com/dashboard/project/djkqzwzblwcrjybcukcx/sql/new).
+2. Replace the editor contents with `supabase/schema.sql` from this repository and click **Run**. This adds the client detail fields and the separate `logno_dates` table, and safely replaces the public policies. It also converts any old Logno pseudo-bookings to Logno markers.
+3. Refresh the [published calendar](https://hajimostafamotors-crypto.github.io/mostafa-convention-hall-dates2/).
 
-Without the SQL step, the web page cannot read or save bookings. This repository cannot run SQL against your Supabase account using a publishable key.
+## Booking information
 
-## Publish with GitHub Pages
+Each event booking collects client name, phone, address and an optional event note. Those details are displayed to all visitors because the website has no login. Only enter them after getting the client's permission. Anyone can add or remove bookings and Logno markers.
 
-In the repository, open **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/(root)`, then save. GitHub will show the public website URL on that page.
-
-## Important privacy and access warning
-
-There is no sign-in by design. Anyone who knows or finds the site can add or delete bookings. The database only stores the date, booking slot, and creation time; do not enter client names, phone numbers, addresses, or other private information. Public no-login writes can be abused, so use this only if that risk is acceptable.
+The site uses the project's public/publishable key in the browser. Never put a Supabase secret or service-role key in the site.
